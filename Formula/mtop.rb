@@ -1,8 +1,8 @@
 class Mtop < Formula
-  desc "Real-time macOS & Apple Silicon CLI, GUI & Menu Bar monitor"
+  desc "Real-time macOS & Windows CLI, GUI & Menu Bar system monitor"
   homepage "https://github.com/Shoqaratio/mtop"
-  url "https://github.com/Shoqaratio/mtop/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "3a6d3792de076f690137b3045faeac5de4654fe2de4992584b342bf5b33b07cc"
+  url "https://github.com/Shoqaratio/mtop/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "798b86fe3cfa0967514bd32dcd3bac0aaad32ccd6ae13c02419cab7ac19702af"
   license "MIT"
 
   depends_on :macos
